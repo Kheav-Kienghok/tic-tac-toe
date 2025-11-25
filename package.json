@@ -2,17 +2,22 @@
   "name": "tictactoe-react",
   "version": "1.0.0",
   "description": "Simple Tic-Tac-Toe teaching example with React 18",
-  "homepage": "https://kheav-kienghok/tic-tac-toe",
+  "homepage": "https://kheav-kienghok.github.io/tic-tac-toe",
   "scripts": {
     "start": "parcel public/index.html",
     "build": "parcel build public/index.html",
     "predeploy": "npm run build",
     "deploy": "gh-pages -d dist"
   },
-  "keywords": ["react", "tictactoe", "teaching"],
+  "keywords": [
+    "react",
+    "tictactoe",
+    "teaching"
+  ],
   "author": "",
   "license": "MIT",
   "dependencies": {
+    "gh-pages": "^6.3.0",
     "react": "^18.2.0",
     "react-dom": "^18.2.0"
   },
